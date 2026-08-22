@@ -1,0 +1,29 @@
+{
+  "kk_id": "khs_00",
+  "kk_pack": "02_00_00",
+  "kk_female_controller": "khs_f_00",
+  "kk_male_controller": "khs_m_00",
+  "kk_label": "恋活 02_00_00 / khs_00，第一条无道具插入（对应正常位）",
+  "hc_template_id": "sou_00",
+  "hc_female_controller": "sou_f_00",
+  "hc_male_controller": "sou_m_00",
+  "hc_template_label": "HoneyCome 正常位 sou_00",
+  "hc_new_id": "sou_90",
+  "new_numeric_id": 90,
+  "heights": ["S", "M", "L"],
+  "template_needles": [
+    "sou_m_00",
+    "sou_f_00",
+    "neck_sou_m_00",
+    "neck_sou_f_00",
+    "cam_sou_00"
+  ],
+  "table_name_needles": [
+    "sou_00",
+    "sou_f_00",
+    "sou_m_00",
+    "neck_sou_f_00",
+    "neck_sou_m_00",
+    "cam_sou_00"
+  ]
+}

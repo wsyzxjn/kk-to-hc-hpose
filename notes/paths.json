@@ -1,0 +1,11 @@
+{
+  "kk_root": "/Volumes/AmatsukaM/Gal/Koikatu",
+  "kk_oo_base": "/Volumes/AmatsukaM/Gal/Koikatu/abdata/chara/oo_base.unity3d",
+  "kk_female_anim": "/Volumes/AmatsukaM/Gal/Koikatu/abdata/h/anim/female/02_00_00.unity3d",
+  "kk_male_anim": "/Volumes/AmatsukaM/Gal/Koikatu/abdata/h/anim/male/02_00_00.unity3d",
+  "hc_root": "/Volumes/AmatsukaM/Gal/HoneyCome v2.0.7P6/HoneyCome",
+  "hc_oo_base": "/Volumes/AmatsukaM/Gal/HoneyCome v2.0.7P6/HoneyCome/abdata/chara/oo_base.unity3d",
+  "hc_female_sonyu": "/Volumes/AmatsukaM/Gal/HoneyCome v2.0.7P6/HoneyCome/abdata/animator/h/female/000_01/sonyu.unity3d",
+  "hc_male_sonyu": "/Volumes/AmatsukaM/Gal/HoneyCome v2.0.7P6/HoneyCome/abdata/animator/h/male/000_01/sonyu.unity3d",
+  "hc_list_h": "/Volumes/AmatsukaM/Gal/HoneyCome v2.0.7P6/HoneyCome/abdata/list/h"
+}

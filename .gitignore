@@ -1,0 +1,17 @@
+# regenerable intermediates (rebuilt by tools/)
+/bundles/
+/extract/
+/retarget/
+/backup/
+/notes/*.log
+
+# build artifacts and caches
+__pycache__/
+*.pyc
+bin/
+obj/
+*.user
+.DS_Store
+
+# verbatim game asset dumps: keep local, do not publish
+/excel/textassets/

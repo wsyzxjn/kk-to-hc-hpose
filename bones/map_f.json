@@ -1,0 +1,3513 @@
+{
+  "side": "female",
+  "root": {
+    "kk": "cf_j_root",
+    "hc": "cf_j_root",
+    "include_position": true
+  },
+  "stats": {
+    "mapped": 155,
+    "same_path_hash": 48,
+    "unmapped_kk": 424,
+    "hc_only": 135,
+    "main_missing": []
+  },
+  "map": {
+    "": {
+      "kk_path": "",
+      "hc_path": "",
+      "kk_hash": 0,
+      "hc_hash": 0
+    },
+    "cf_d_ana": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_ana",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_ana",
+      "kk_hash": 723323190,
+      "hc_hash": 723323190
+    },
+    "cf_d_arm01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm00_L/cf_d_arm01_L",
+      "kk_hash": 492943715,
+      "hc_hash": 4271623083
+    },
+    "cf_d_arm01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm00_R/cf_d_arm01_R",
+      "kk_hash": 3705944706,
+      "hc_hash": 1392466989
+    },
+    "cf_d_arm02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm00_L/cf_d_arm02_L",
+      "kk_hash": 522651450,
+      "hc_hash": 4242372082
+    },
+    "cf_d_arm02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm00_R/cf_d_arm02_R",
+      "kk_hash": 3735192795,
+      "hc_hash": 1354359412
+    },
+    "cf_d_arm03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm00_L/cf_d_arm03_L",
+      "kk_hash": 518352141,
+      "hc_hash": 4246675397
+    },
+    "cf_d_arm03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm00_R/cf_d_arm03_R",
+      "kk_hash": 3747671788,
+      "hc_hash": 1367050307
+    },
+    "cf_d_bust00": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00",
+      "kk_hash": 606673802,
+      "hc_hash": 606673802
+    },
+    "cf_d_forearm02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_d_forearm02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_d_forearm00_L/cf_d_forearm02_L",
+      "kk_hash": 1655882038,
+      "hc_hash": 3006727114
+    },
+    "cf_d_forearm02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_d_forearm02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_d_forearm00_R/cf_d_forearm02_R",
+      "kk_hash": 2554432029,
+      "hc_hash": 1099542872
+    },
+    "cf_d_kneeF_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_kneeF_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_s_knee_L/cf_d_kneeF_L",
+      "kk_hash": 2832652209,
+      "hc_hash": 1648581787
+    },
+    "cf_d_kneeF_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_kneeF_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_s_knee_R/cf_d_kneeF_R",
+      "kk_hash": 3747586854,
+      "hc_hash": 4123042657
+    },
+    "cf_d_leg02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg00_L/cf_d_leg02_L",
+      "kk_hash": 3529340288,
+      "hc_hash": 1612478811
+    },
+    "cf_d_leg02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg00_R/cf_d_leg02_R",
+      "kk_hash": 2782134551,
+      "hc_hash": 3430477533
+    },
+    "cf_d_leg03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg00_L/cf_d_leg03_L",
+      "kk_hash": 3550420919,
+      "hc_hash": 1641943916
+    },
+    "cf_d_leg03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg00_R/cf_d_leg03_R",
+      "kk_hash": 2752932640,
+      "hc_hash": 3451553002
+    },
+    "cf_d_siri_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L",
+      "kk_hash": 3602820341,
+      "hc_hash": 3602820341
+    },
+    "cf_d_siri_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R",
+      "kk_hash": 749834646,
+      "hc_hash": 749834646
+    },
+    "cf_d_thigh01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh00_L/cf_d_thigh01_L",
+      "kk_hash": 3130091147,
+      "hc_hash": 1958902728
+    },
+    "cf_d_thigh01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh00_R/cf_d_thigh01_R",
+      "kk_hash": 2252051421,
+      "hc_hash": 4151916512
+    },
+    "cf_d_thigh02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh00_L/cf_d_thigh02_L",
+      "kk_hash": 3101153490,
+      "hc_hash": 1988412817
+    },
+    "cf_d_thigh02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh00_R/cf_d_thigh02_R",
+      "kk_hash": 2222796164,
+      "hc_hash": 4114581945
+    },
+    "cf_d_thigh03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh00_L/cf_d_thigh03_L",
+      "kk_hash": 3105207013,
+      "hc_hash": 2001121190
+    },
+    "cf_d_thigh03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh00_R/cf_d_thigh03_R",
+      "kk_hash": 2243905459,
+      "hc_hash": 4110279566
+    },
+    "cf_j_ana": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_ana/cf_j_ana",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_ana/cf_j_ana",
+      "kk_hash": 296702233,
+      "hc_hash": 296702233
+    },
+    "cf_j_arm00_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L",
+      "kk_hash": 467529131,
+      "hc_hash": 3842642018
+    },
+    "cf_j_arm00_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R",
+      "kk_hash": 2367934743,
+      "hc_hash": 2989245677
+    },
+    "cf_j_bnip02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_j_bnip02root_L/cf_s_bnip02_L/cf_j_bnip02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_t_bust01_L/cf_j_bust01_L/cf_t_bust02_L/cf_j_bust02_L/cf_t_bust03_L/cf_j_bust03_L/cf_t_bnip02_root_L/cf_j_bnip02_root_L/cf_t_bnip02_L/cf_j_bnip02_L",
+      "kk_hash": 1418477923,
+      "hc_hash": 681005979
+    },
+    "cf_j_bnip02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_j_bnip02root_R/cf_s_bnip02_R/cf_j_bnip02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_t_bust01_R/cf_j_bust01_R/cf_t_bust02_R/cf_j_bust02_R/cf_t_bust03_R/cf_j_bust03_R/cf_t_bnip02_root_R/cf_j_bnip02_root_R/cf_t_bnip02_R/cf_j_bnip02_R",
+      "kk_hash": 2153945513,
+      "hc_hash": 1524910801
+    },
+    "cf_j_bust01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_t_bust01_L/cf_j_bust01_L",
+      "kk_hash": 2443603755,
+      "hc_hash": 4006416406
+    },
+    "cf_j_bust01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_t_bust01_R/cf_j_bust01_R",
+      "kk_hash": 2077052236,
+      "hc_hash": 78000753
+    },
+    "cf_j_bust02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_t_bust01_L/cf_j_bust01_L/cf_t_bust02_L/cf_j_bust02_L",
+      "kk_hash": 420864859,
+      "hc_hash": 1275347955
+    },
+    "cf_j_bust02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_t_bust01_R/cf_j_bust01_R/cf_t_bust02_R/cf_j_bust02_R",
+      "kk_hash": 2181457971,
+      "hc_hash": 3608660123
+    },
+    "cf_j_bust03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_t_bust01_L/cf_j_bust01_L/cf_t_bust02_L/cf_j_bust02_L/cf_t_bust03_L/cf_j_bust03_L",
+      "kk_hash": 3861902985,
+      "hc_hash": 2855719216
+    },
+    "cf_j_bust03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_t_bust01_R/cf_j_bust01_R/cf_t_bust02_R/cf_j_bust02_R/cf_t_bust03_R/cf_j_bust03_R",
+      "kk_hash": 3097521731,
+      "hc_hash": 4105783802
+    },
+    "cf_j_foot_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L/cf_j_foot_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L/cf_j_foot_L",
+      "kk_hash": 2034558990,
+      "hc_hash": 2034558990
+    },
+    "cf_j_foot_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R/cf_j_foot_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R/cf_j_foot_R",
+      "kk_hash": 1529156440,
+      "hc_hash": 1529156440
+    },
+    "cf_j_forearm01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L",
+      "kk_hash": 1091032565,
+      "hc_hash": 3023237428
+    },
+    "cf_j_forearm01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+      "kk_hash": 1140841689,
+      "hc_hash": 3332520888
+    },
+    "cf_j_hand_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L",
+      "kk_hash": 577372292,
+      "hc_hash": 2375395079
+    },
+    "cf_j_hand_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R",
+      "kk_hash": 2474537456,
+      "hc_hash": 1320136523
+    },
+    "cf_j_head": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head",
+      "kk_hash": 2457634250,
+      "hc_hash": 2457634250
+    },
+    "cf_j_hips": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips",
+      "kk_hash": 3777289355,
+      "hc_hash": 3777289355
+    },
+    "cf_j_index01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_index01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_index01_L",
+      "kk_hash": 353279895,
+      "hc_hash": 3530805110
+    },
+    "cf_j_index01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_index01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_index01_R",
+      "kk_hash": 3759145356,
+      "hc_hash": 414437740
+    },
+    "cf_j_index02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_index01_L/cf_j_index02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_index01_L/cf_j_index02_L",
+      "kk_hash": 3810347843,
+      "hc_hash": 2830156555
+    },
+    "cf_j_index02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_index01_R/cf_j_index02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_index01_R/cf_j_index02_R",
+      "kk_hash": 1058142961,
+      "hc_hash": 2073030928
+    },
+    "cf_j_index03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_index01_L/cf_j_index02_L/cf_j_index03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_index01_L/cf_j_index02_L/cf_j_index03_L",
+      "kk_hash": 3071572506,
+      "hc_hash": 394600790
+    },
+    "cf_j_index03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_index01_R/cf_j_index02_R/cf_j_index03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_index01_R/cf_j_index02_R/cf_j_index03_R",
+      "kk_hash": 286993460,
+      "hc_hash": 915372699
+    },
+    "cf_j_kokan": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cf_j_kokan",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_s_kokan/cf_j_kokan",
+      "kk_hash": 737926982,
+      "hc_hash": 3832973626
+    },
+    "cf_j_leg01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L",
+      "kk_hash": 1462519506,
+      "hc_hash": 1462519506
+    },
+    "cf_j_leg01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R",
+      "kk_hash": 660061,
+      "hc_hash": 660061
+    },
+    "cf_j_leg03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L",
+      "kk_hash": 459129893,
+      "hc_hash": 459129893
+    },
+    "cf_j_leg03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R",
+      "kk_hash": 1825878194,
+      "hc_hash": 1825878194
+    },
+    "cf_j_little01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_little01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_little01_L",
+      "kk_hash": 266480249,
+      "hc_hash": 3626534343
+    },
+    "cf_j_little01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_little01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_little01_R",
+      "kk_hash": 2872901559,
+      "hc_hash": 198098463
+    },
+    "cf_j_little02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_little01_L/cf_j_little02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_little01_L/cf_j_little02_L",
+      "kk_hash": 3250812660,
+      "hc_hash": 436269894
+    },
+    "cf_j_little02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_little01_R/cf_j_little02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_little01_R/cf_j_little02_R",
+      "kk_hash": 639269307,
+      "hc_hash": 4138542592
+    },
+    "cf_j_little03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_little01_L/cf_j_little02_L/cf_j_little03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_little01_L/cf_j_little02_L/cf_j_little03_L",
+      "kk_hash": 3920682778,
+      "hc_hash": 1316457555
+    },
+    "cf_j_little03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_little01_R/cf_j_little02_R/cf_j_little03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_little01_R/cf_j_little02_R/cf_j_little03_R",
+      "kk_hash": 1046974986,
+      "hc_hash": 4156564991
+    },
+    "cf_j_middle01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_middle01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_middle01_L",
+      "kk_hash": 4215663778,
+      "hc_hash": 747586332
+    },
+    "cf_j_middle01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_middle01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_middle01_R",
+      "kk_hash": 1604008300,
+      "hc_hash": 4285102276
+    },
+    "cf_j_middle02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_middle01_L/cf_j_middle02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_middle01_L/cf_j_middle02_L",
+      "kk_hash": 2892033993,
+      "hc_hash": 2007198331
+    },
+    "cf_j_middle02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_middle01_R/cf_j_middle02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_middle01_R/cf_j_middle02_R",
+      "kk_hash": 1270472838,
+      "hc_hash": 2601434941
+    },
+    "cf_j_middle03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_middle01_L/cf_j_middle02_L/cf_j_middle03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_middle01_L/cf_j_middle02_L/cf_j_middle03_L",
+      "kk_hash": 3799739937,
+      "hc_hash": 1169964392
+    },
+    "cf_j_middle03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_middle01_R/cf_j_middle02_R/cf_j_middle03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_middle01_R/cf_j_middle02_R/cf_j_middle03_R",
+      "kk_hash": 900473649,
+      "hc_hash": 4228617412
+    },
+    "cf_j_neck": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck",
+      "kk_hash": 2760404166,
+      "hc_hash": 2760404166
+    },
+    "cf_j_ring01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_ring01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_ring01_L",
+      "kk_hash": 3294089424,
+      "hc_hash": 1856996779
+    },
+    "cf_j_ring01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_ring01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_ring01_R",
+      "kk_hash": 788701690,
+      "hc_hash": 4001114151
+    },
+    "cf_j_ring02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_ring01_L/cf_j_ring02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_ring01_L/cf_j_ring02_L",
+      "kk_hash": 2521103574,
+      "hc_hash": 1994754618
+    },
+    "cf_j_ring02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_ring01_R/cf_j_ring02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_ring01_R/cf_j_ring02_R",
+      "kk_hash": 3031879432,
+      "hc_hash": 764876169
+    },
+    "cf_j_ring03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_ring01_L/cf_j_ring02_L/cf_j_ring03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_ring01_L/cf_j_ring02_L/cf_j_ring03_L",
+      "kk_hash": 500462768,
+      "hc_hash": 3875044831
+    },
+    "cf_j_ring03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_ring01_R/cf_j_ring02_R/cf_j_ring03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_ring01_R/cf_j_ring02_R/cf_j_ring03_R",
+      "kk_hash": 1154350928,
+      "hc_hash": 3904953794
+    },
+    "cf_j_root": {
+      "kk_path": "cf_j_root",
+      "hc_path": "cf_j_root",
+      "kk_hash": 1684196300,
+      "hc_hash": 1684196300
+    },
+    "cf_j_shoulder_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L",
+      "kk_hash": 1024347768,
+      "hc_hash": 2503760766
+    },
+    "cf_j_shoulder_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R",
+      "kk_hash": 2440303344,
+      "hc_hash": 1865639453
+    },
+    "cf_j_siri_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L/cf_d_siri01_L/cf_j_siri_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L/cf_n_siri01_L/cf_j_siri_L",
+      "kk_hash": 3739110461,
+      "hc_hash": 1238213565
+    },
+    "cf_j_siri_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R/cf_d_siri01_R/cf_j_siri_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R/cf_n_siri01_R/cf_j_siri_R",
+      "kk_hash": 1251998508,
+      "hc_hash": 3716945068
+    },
+    "cf_j_spine01": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01",
+      "kk_hash": 3624802542,
+      "hc_hash": 3624802542
+    },
+    "cf_j_spine02": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02",
+      "kk_hash": 4054629847,
+      "hc_hash": 4054629847
+    },
+    "cf_j_spine03": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03",
+      "kk_hash": 4232806941,
+      "hc_hash": 4232806941
+    },
+    "cf_j_tang_01": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01",
+      "kk_hash": 890264964,
+      "hc_hash": 890264964
+    },
+    "cf_j_tang_02": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02",
+      "kk_hash": 3097867311,
+      "hc_hash": 3097867311
+    },
+    "cf_j_tang_03": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03",
+      "kk_hash": 3546561777,
+      "hc_hash": 3546561777
+    },
+    "cf_j_tang_04": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04",
+      "kk_hash": 837657261,
+      "hc_hash": 837657261
+    },
+    "cf_j_tang_05": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04/cf_j_tang_05",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04/cf_j_tang_05",
+      "kk_hash": 1871682533,
+      "hc_hash": 1871682533
+    },
+    "cf_j_tang_L_03": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_L_03",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_L_03",
+      "kk_hash": 1733644146,
+      "hc_hash": 1733644146
+    },
+    "cf_j_tang_L_04": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04/cf_j_tang_L_04",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04/cf_j_tang_L_04",
+      "kk_hash": 2673255297,
+      "hc_hash": 2673255297
+    },
+    "cf_j_tang_L_05": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04/cf_j_tang_05/cf_j_tang_L_05",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04/cf_j_tang_05/cf_j_tang_L_05",
+      "kk_hash": 1397127454,
+      "hc_hash": 1397127454
+    },
+    "cf_j_tang_R_03": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_R_03",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_R_03",
+      "kk_hash": 3616763870,
+      "hc_hash": 3616763870
+    },
+    "cf_j_tang_R_04": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04/cf_j_tang_R_04",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04/cf_j_tang_R_04",
+      "kk_hash": 797999917,
+      "hc_hash": 797999917
+    },
+    "cf_j_tang_R_05": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04/cf_j_tang_05/cf_j_tang_R_05",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/cf_j_tang_01/cf_j_tang_02/cf_j_tang_03/cf_j_tang_04/cf_j_tang_05/cf_j_tang_R_05",
+      "kk_hash": 3816839602,
+      "hc_hash": 3816839602
+    },
+    "cf_j_thigh00_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L",
+      "kk_hash": 2474719366,
+      "hc_hash": 2474719366
+    },
+    "cf_j_thigh00_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R",
+      "kk_hash": 1770915301,
+      "hc_hash": 1770915301
+    },
+    "cf_j_thumb01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_thumb01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_thumb01_L",
+      "kk_hash": 2302978306,
+      "hc_hash": 1312422371
+    },
+    "cf_j_thumb01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_thumb01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_thumb01_R",
+      "kk_hash": 2086287129,
+      "hc_hash": 2230970361
+    },
+    "cf_j_thumb02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_thumb01_L/cf_j_thumb02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_thumb01_L/cf_j_thumb02_L",
+      "kk_hash": 4213611451,
+      "hc_hash": 2961904627
+    },
+    "cf_j_thumb02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_thumb01_R/cf_j_thumb02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_thumb01_R/cf_j_thumb02_R",
+      "kk_hash": 657074697,
+      "hc_hash": 1672749544
+    },
+    "cf_j_thumb03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_thumb01_L/cf_j_thumb02_L/cf_j_thumb03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_j_thumb01_L/cf_j_thumb02_L/cf_j_thumb03_L",
+      "kk_hash": 3805300718,
+      "hc_hash": 1111563426
+    },
+    "cf_j_thumb03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_thumb01_R/cf_j_thumb02_R/cf_j_thumb03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_j_thumb01_R/cf_j_thumb02_R/cf_j_thumb03_R",
+      "kk_hash": 1155469760,
+      "hc_hash": 1665877871
+    },
+    "cf_j_toes_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L/cf_j_foot_L/cf_j_toes_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L/cf_j_foot_L/cf_j_toes_L",
+      "kk_hash": 295951513,
+      "hc_hash": 295951513
+    },
+    "cf_j_toes_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R/cf_j_foot_R/cf_j_toes_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R/cf_j_foot_R/cf_j_toes_R",
+      "kk_hash": 2767701,
+      "hc_hash": 2767701
+    },
+    "cf_j_waist01": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01",
+      "kk_hash": 1532799942,
+      "hc_hash": 1532799942
+    },
+    "cf_j_waist02": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02",
+      "kk_hash": 3037973396,
+      "hc_hash": 3037973396
+    },
+    "cf_n_height": {
+      "kk_path": "cf_j_root/cf_n_height",
+      "hc_path": "cf_j_root/cf_n_height",
+      "kk_hash": 4271693172,
+      "hc_hash": 4271693172
+    },
+    "cf_o_root": {
+      "kk_path": "cf_o_root",
+      "hc_path": "cf_o_root",
+      "kk_hash": 883907199,
+      "hc_hash": 883907199
+    },
+    "cf_s_ana": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_ana/cf_j_ana/cf_s_ana",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_ana/cf_j_ana/cf_s_ana",
+      "kk_hash": 3051322281,
+      "hc_hash": 3051322281
+    },
+    "cf_s_arm01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm01_L/cf_s_arm01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm00_L/cf_d_arm01_L/cf_s_arm01_L",
+      "kk_hash": 4124445818,
+      "hc_hash": 3455778138
+    },
+    "cf_s_arm01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm01_R/cf_s_arm01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm00_R/cf_d_arm01_R/cf_s_arm01_R",
+      "kk_hash": 4198782599,
+      "hc_hash": 2085904005
+    },
+    "cf_s_arm02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm02_L/cf_s_arm02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm00_L/cf_d_arm02_L/cf_s_arm02_L",
+      "kk_hash": 3730310865,
+      "hc_hash": 3866425329
+    },
+    "cf_s_arm02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm02_R/cf_s_arm02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm00_R/cf_d_arm02_R/cf_s_arm02_R",
+      "kk_hash": 3519700012,
+      "hc_hash": 1473926190
+    },
+    "cf_s_arm03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm03_L/cf_s_arm03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm00_L/cf_d_arm03_L/cf_s_arm03_L",
+      "kk_hash": 1911750007,
+      "hc_hash": 1239288919
+    },
+    "cf_s_arm03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm03_R/cf_s_arm03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm00_R/cf_d_arm03_R/cf_s_arm03_R",
+      "kk_hash": 2120263562,
+      "hc_hash": 4168134536
+    },
+    "cf_s_bnip01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_s_bnip01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_t_bust01_L/cf_j_bust01_L/cf_t_bust02_L/cf_j_bust02_L/cf_t_bust03_L/cf_j_bust03_L/cf_s_bnip01_bustsize_L/cf_s_bnip01_L",
+      "kk_hash": 335990797,
+      "hc_hash": 45459092
+    },
+    "cf_s_bnip01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_s_bnip01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_t_bust01_R/cf_j_bust01_R/cf_t_bust02_R/cf_j_bust02_R/cf_t_bust03_R/cf_j_bust03_R/cf_s_bnip01_bustsize_R/cf_s_bnip01_R",
+      "kk_hash": 2270708201,
+      "hc_hash": 427765450
+    },
+    "cf_s_bust00_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L",
+      "kk_hash": 4025111112,
+      "hc_hash": 4025111112
+    },
+    "cf_s_bust00_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R",
+      "kk_hash": 367357739,
+      "hc_hash": 367357739
+    },
+    "cf_s_bust01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_s_bust01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_t_bust01_L/cf_j_bust01_L/cf_s_bust01_L",
+      "kk_hash": 2079488625,
+      "hc_hash": 3460335900
+    },
+    "cf_s_bust01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_s_bust01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_t_bust01_R/cf_j_bust01_R/cf_s_bust01_R",
+      "kk_hash": 664121184,
+      "hc_hash": 2452053005
+    },
+    "cf_s_bust02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_s_bust02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_t_bust01_L/cf_j_bust01_L/cf_t_bust02_L/cf_j_bust02_L/cf_s_bust02_L",
+      "kk_hash": 1733932111,
+      "hc_hash": 2539094868
+    },
+    "cf_s_bust02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_s_bust02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_t_bust01_R/cf_j_bust01_R/cf_t_bust02_R/cf_j_bust02_R/cf_s_bust02_R",
+      "kk_hash": 3837905819,
+      "hc_hash": 349174912
+    },
+    "cf_s_bust03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_s_bust03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_t_bust01_L/cf_j_bust01_L/cf_t_bust02_L/cf_j_bust02_L/cf_t_bust03_L/cf_j_bust03_L/cf_s_bust03_L",
+      "kk_hash": 1853908652,
+      "hc_hash": 1805460306
+    },
+    "cf_s_bust03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_s_bust03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_t_bust01_R/cf_j_bust01_R/cf_t_bust02_R/cf_j_bust02_R/cf_t_bust03_R/cf_j_bust03_R/cf_s_bust03_R",
+      "kk_hash": 4068986708,
+      "hc_hash": 4154100394
+    },
+    "cf_s_elbo_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_s_elbo_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_s_elbo_L",
+      "kk_hash": 1125363122,
+      "hc_hash": 3340508739
+    },
+    "cf_s_elbo_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_s_elbo_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_s_elbo_R",
+      "kk_hash": 4060601542,
+      "hc_hash": 3008832063
+    },
+    "cf_s_forearm01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_s_forearm01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_d_forearm00_L/cf_d_forearm01_L/cf_s_forearm01_L",
+      "kk_hash": 2843795437,
+      "hc_hash": 2058977242
+    },
+    "cf_s_forearm01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_s_forearm01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_d_forearm00_R/cf_d_forearm01_R/cf_s_forearm01_R",
+      "kk_hash": 1400083654,
+      "hc_hash": 875814026
+    },
+    "cf_s_forearm02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_d_forearm02_L/cf_s_forearm02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_d_forearm00_L/cf_d_forearm02_L/cf_s_forearm02_L",
+      "kk_hash": 757224663,
+      "hc_hash": 3612773449
+    },
+    "cf_s_forearm02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_d_forearm02_R/cf_s_forearm02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_d_forearm00_R/cf_d_forearm02_R/cf_s_forearm02_R",
+      "kk_hash": 3660338241,
+      "hc_hash": 2581344025
+    },
+    "cf_s_hand_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_sub_L/cf_s_hand_L",
+      "kk_hash": 3247345991,
+      "hc_hash": 3099297093
+    },
+    "cf_s_hand_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_sub_R/cf_s_hand_R",
+      "kk_hash": 1379626704,
+      "hc_hash": 4007530009
+    },
+    "cf_s_head": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head",
+      "kk_hash": 2325646207,
+      "hc_hash": 2325646207
+    },
+    "cf_s_leg01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_s_leg01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg00_L/cf_d_leg01_L/cf_s_leg01_L",
+      "kk_hash": 414901345,
+      "hc_hash": 3530884164
+    },
+    "cf_s_leg01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_s_leg01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg00_R/cf_d_leg01_R/cf_s_leg01_R",
+      "kk_hash": 1865650422,
+      "hc_hash": 1675339675
+    },
+    "cf_s_leg02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg02_L/cf_s_leg02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg00_L/cf_d_leg02_L/cf_s_leg02_L",
+      "kk_hash": 790459264,
+      "hc_hash": 4193980143
+    },
+    "cf_s_leg02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg02_R/cf_s_leg02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg00_R/cf_d_leg02_R/cf_s_leg02_R",
+      "kk_hash": 2205803526,
+      "hc_hash": 1213574448
+    },
+    "cf_s_leg03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg03_L/cf_s_leg03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg00_L/cf_d_leg03_L/cf_s_leg03_L",
+      "kk_hash": 2159511590,
+      "hc_hash": 1448211785
+    },
+    "cf_s_leg03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg03_R/cf_s_leg03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg00_R/cf_d_leg03_R/cf_s_leg03_R",
+      "kk_hash": 752033696,
+      "hc_hash": 3892270742
+    },
+    "cf_s_neck": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_s_neck",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_s_neck",
+      "kk_hash": 826799702,
+      "hc_hash": 826799702
+    },
+    "cf_s_shoulder02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_d_shoulder02_L/cf_s_shoulder02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_L/cf_j_shoulder02_L/cf_s_shoulder02_L",
+      "kk_hash": 1250710871,
+      "hc_hash": 2061011777
+    },
+    "cf_s_shoulder02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_d_shoulder02_R/cf_s_shoulder02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_shoulder_R/cf_j_shoulder02_R/cf_s_shoulder02_R",
+      "kk_hash": 539950834,
+      "hc_hash": 229643453
+    },
+    "cf_s_siri_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L/cf_d_siri01_L/cf_j_siri_L/cf_s_siri_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L/cf_n_siri01_L/cf_j_siri_L/cf_s_siri_L",
+      "kk_hash": 1211277370,
+      "hc_hash": 4267019687
+    },
+    "cf_s_siri_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R/cf_d_siri01_R/cf_j_siri_R/cf_s_siri_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R/cf_n_siri01_R/cf_j_siri_R/cf_s_siri_R",
+      "kk_hash": 3039897702,
+      "hc_hash": 55969275
+    },
+    "cf_s_spine01": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_s_spine01",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_s_spine01",
+      "kk_hash": 1757812807,
+      "hc_hash": 1757812807
+    },
+    "cf_s_spine02": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_s_spine02",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_s_spine02",
+      "kk_hash": 2335131297,
+      "hc_hash": 2335131297
+    },
+    "cf_s_spine03": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03",
+      "kk_hash": 1188900940,
+      "hc_hash": 1188900940
+    },
+    "cf_s_thigh01_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh01_L/cf_s_thigh01_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh00_L/cf_d_thigh01_L/cf_s_thigh01_L",
+      "kk_hash": 475864161,
+      "hc_hash": 457576931
+    },
+    "cf_s_thigh01_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh01_R/cf_s_thigh01_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh00_R/cf_d_thigh01_R/cf_s_thigh01_R",
+      "kk_hash": 2682671177,
+      "hc_hash": 2596958926
+    },
+    "cf_s_thigh02_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh02_L/cf_s_thigh02_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh00_L/cf_d_thigh02_L/cf_s_thigh02_L",
+      "kk_hash": 4103962458,
+      "hc_hash": 4085674712
+    },
+    "cf_s_thigh02_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh02_R/cf_s_thigh02_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh00_R/cf_d_thigh02_R/cf_s_thigh02_R",
+      "kk_hash": 1998992242,
+      "hc_hash": 1913262581
+    },
+    "cf_s_thigh03_L": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh03_L/cf_s_thigh03_L",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh00_L/cf_d_thigh03_L/cf_s_thigh03_L",
+      "kk_hash": 437101452,
+      "hc_hash": 488025614
+    },
+    "cf_s_thigh03_R": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh03_R/cf_s_thigh03_R",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh00_R/cf_d_thigh03_R/cf_s_thigh03_R",
+      "kk_hash": 2578902948,
+      "hc_hash": 2627390755
+    },
+    "cf_s_waist01": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_s_waist01",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_s_waist01",
+      "kk_hash": 746155524,
+      "hc_hash": 746155524
+    },
+    "cf_s_waist02": {
+      "kk_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_s_waist02",
+      "hc_path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_s_waist02",
+      "kk_hash": 2557411687,
+      "hc_hash": 2557411687
+    }
+  },
+  "unmapped_kk": [
+    {
+      "leaf": "a_n_ana",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_ana/cf_j_ana/cf_s_ana/a_n_ana",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_ankle_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg03_L/cf_s_leg03_L/a_n_ankle_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_ankle_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg03_R/cf_s_leg03_R/a_n_ankle_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_arm_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm02_L/cf_s_arm02_L/a_n_arm_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_arm_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm02_R/cf_s_arm02_R/a_n_arm_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_back",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03/a_n_back",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_back_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03/a_n_back_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_back_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03/a_n_back_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_bust",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03/a_n_bust",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_bust_f",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03/a_n_bust_f",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_dan",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00/cm_J_dan101_00/a_n_dan",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_elbo_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_s_forearm01_L/a_n_elbo_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_elbo_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_s_forearm01_R/a_n_elbo_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_hand_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/a_n_hand_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_hand_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/a_n_hand_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_heel_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L/cf_j_foot_L/a_n_heel_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_heel_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R/cf_j_foot_R/a_n_heel_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_ind_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_index01_L/a_n_ind_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_ind_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_index01_R/a_n_ind_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_knee_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_s_leg01_L/a_n_knee_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_knee_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_s_leg01_R/a_n_knee_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_kokan",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cf_j_kokan/a_n_kokan",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_leg_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh02_L/cf_s_thigh02_L/a_n_leg_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_leg_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh02_R/cf_s_thigh02_R/a_n_leg_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_mid_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_middle01_L/a_n_mid_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_mid_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_middle01_R/a_n_mid_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_neck",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_s_neck/a_n_neck",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_nip_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_j_bnip02root_L/cf_s_bnip02_L/cf_j_bnip02_L/cf_s_bnipacc_L/a_n_nip_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_nip_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_j_bnip02root_R/cf_s_bnip02_R/cf_j_bnip02_R/cf_s_bnipacc_R/a_n_nip_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_ring_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_ring01_L/a_n_ring_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_ring_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_ring01_R/a_n_ring_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_shoulder_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_d_shoulder02_L/cf_s_shoulder02_L/a_n_shoulder_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_shoulder_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_d_shoulder02_R/cf_s_shoulder02_R/a_n_shoulder_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_waist",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_s_waist01/a_n_waist",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_waist_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_s_waist01/a_n_waist_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_waist_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_s_waist01/a_n_waist_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_waist_b",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_s_waist01/a_n_waist_b",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_waist_f",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_s_waist01/a_n_waist_f",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_wrist_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_d_wrist_L/cf_s_wrist_L/a_n_wrist_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "a_n_wrist_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_d_wrist_R/cf_s_wrist_R/a_n_wrist_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_backsk_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_backsk_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_d_bnip01_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_bnip01_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_bust01_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_bust01_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_bust02_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_bust02_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_bust03_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_bust03_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_hand_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_d_wrist_L/cf_s_wrist_L/cf_d_hand_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_hand_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_d_wrist_R/cf_s_wrist_R/cf_d_hand_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_hit_bust_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_hit_bust_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_hit_bust_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_hit_bust_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_kokan",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_shoulder02_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_d_shoulder02_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_shoulder02_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_d_shoulder02_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_shoulder_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_shoulder_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_siri01_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L/cf_d_siri01_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_siri01_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R/cf_d_siri01_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_sirihit_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_sirihit_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_sirihit_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_sirihit_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_sk_00_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_00_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_d_sk_01_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_01_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_d_sk_02_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_02_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_d_sk_03_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_03_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_d_sk_04_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_04_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_d_sk_05_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_05_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_d_sk_06_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_06_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_d_sk_07_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_07_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_d_sk_top",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_d_spinesk_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_spinesk_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_wrist_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_d_wrist_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_d_wrist_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_d_wrist_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_hit_arm_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_hit_arm_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_arm_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_hit_arm_R",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_berry",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_hit_berry",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_bust02_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_hit_bust_L/cf_hit_bust02_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_bust02_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_hit_bust_R/cf_hit_bust02_R",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_bust03_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_s_bust03_L/cf_hit_bust03_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_bust03_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_hit_bust03_R",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_leg01_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_s_leg01_L/cf_hit_leg01_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_leg01_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_s_leg01_R/cf_hit_leg01_R",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_leg02_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L/cf_j_foot_L/cf_hit_leg02_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_leg02_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R/cf_j_foot_R/cf_hit_leg02_R",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_neck",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_s_neck/cf_hit_neck",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_shoulder_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_hit_shoulder_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_shoulder_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_hit_shoulder_R",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_siri_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L/cf_d_siri01_L/cf_j_siri_L/cf_s_siri_L/cf_hit_siri_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_siri_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R/cf_d_siri01_R/cf_j_siri_R/cf_s_siri_R/cf_hit_siri_R",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_spine01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_hit_spine01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_spine02_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_hit_spine02_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_spine03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03/cf_hit_spine03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_thigh01_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh01_L/cf_s_thigh01_L/cf_hit_thigh01_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_thigh01_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh01_R/cf_s_thigh01_R/cf_hit_thigh01_R",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_thigh02_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh02_L/cf_s_thigh02_L/cf_hit_thigh02_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_thigh02_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh02_R/cf_s_thigh02_R/cf_hit_thigh02_R",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_thigh03_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_s_leg01_L/a_n_knee_L/cf_hit_thigh03_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_thigh03_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_s_leg01_R/a_n_knee_R/cf_hit_thigh03_R",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_waist02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_s_waist02/cf_hit_waist02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_waist_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_hit_waist_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_wrist_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_d_forearm02_L/cf_s_forearm02_L/cf_hit_wrist_L",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_hit_wrist_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_d_forearm02_R/cf_s_forearm02_R/cf_hit_wrist_R",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_backsk_C_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_backsk_00/cf_j_backsk_C_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_backsk_C_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_backsk_00/cf_j_backsk_C_01/cf_j_backsk_C_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_backsk_C_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_backsk_00/cf_j_backsk_C_01/cf_j_backsk_C_02/cf_j_backsk_C_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_backsk_L_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_backsk_00/cf_j_backsk_L_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_backsk_L_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_backsk_00/cf_j_backsk_L_01/cf_j_backsk_L_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_backsk_L_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_backsk_00/cf_j_backsk_L_01/cf_j_backsk_L_02/cf_j_backsk_L_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_backsk_R_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_backsk_00/cf_j_backsk_R_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_backsk_R_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_backsk_00/cf_j_backsk_R_01/cf_j_backsk_R_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_backsk_R_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_backsk_00/cf_j_backsk_R_01/cf_j_backsk_R_02/cf_j_backsk_R_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_bnip02root_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_j_bnip02root_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_j_bnip02root_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_j_bnip02root_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_j_index04_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_index01_L/cf_j_index02_L/cf_j_index03_L/cf_j_index04_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_j_index04_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_index01_R/cf_j_index02_R/cf_j_index03_R/cf_j_index04_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_j_little04_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_little01_L/cf_j_little02_L/cf_j_little03_L/cf_j_little04_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_j_little04_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_little01_R/cf_j_little02_R/cf_j_little03_R/cf_j_little04_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_j_middle04_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_middle01_L/cf_j_middle02_L/cf_j_middle03_L/cf_j_middle04_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_j_middle04_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_middle01_R/cf_j_middle02_R/cf_j_middle03_R/cf_j_middle04_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_j_ring04_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_ring01_L/cf_j_ring02_L/cf_j_ring03_L/cf_j_ring04_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_j_ring04_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_ring01_R/cf_j_ring02_R/cf_j_ring03_R/cf_j_ring04_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_j_sk_00_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_00_00/cf_j_sk_00_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_00_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_00_00/cf_j_sk_00_00/cf_j_sk_00_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_00_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_00_00/cf_j_sk_00_00/cf_j_sk_00_01/cf_j_sk_00_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_00_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_00_00/cf_j_sk_00_00/cf_j_sk_00_01/cf_j_sk_00_02/cf_j_sk_00_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_00_04",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_00_00/cf_j_sk_00_00/cf_j_sk_00_01/cf_j_sk_00_02/cf_j_sk_00_03/cf_j_sk_00_04",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_00_05",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_00_00/cf_j_sk_00_00/cf_j_sk_00_01/cf_j_sk_00_02/cf_j_sk_00_03/cf_j_sk_00_04/cf_j_sk_00_05",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_01_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_01_00/cf_j_sk_01_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_01_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_01_00/cf_j_sk_01_00/cf_j_sk_01_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_01_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_01_00/cf_j_sk_01_00/cf_j_sk_01_01/cf_j_sk_01_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_01_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_01_00/cf_j_sk_01_00/cf_j_sk_01_01/cf_j_sk_01_02/cf_j_sk_01_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_01_04",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_01_00/cf_j_sk_01_00/cf_j_sk_01_01/cf_j_sk_01_02/cf_j_sk_01_03/cf_j_sk_01_04",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_01_05",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_01_00/cf_j_sk_01_00/cf_j_sk_01_01/cf_j_sk_01_02/cf_j_sk_01_03/cf_j_sk_01_04/cf_j_sk_01_05",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_02_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_02_00/cf_j_sk_02_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_02_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_02_00/cf_j_sk_02_00/cf_j_sk_02_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_02_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_02_00/cf_j_sk_02_00/cf_j_sk_02_01/cf_j_sk_02_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_02_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_02_00/cf_j_sk_02_00/cf_j_sk_02_01/cf_j_sk_02_02/cf_j_sk_02_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_02_04",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_02_00/cf_j_sk_02_00/cf_j_sk_02_01/cf_j_sk_02_02/cf_j_sk_02_03/cf_j_sk_02_04",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_02_05",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_02_00/cf_j_sk_02_00/cf_j_sk_02_01/cf_j_sk_02_02/cf_j_sk_02_03/cf_j_sk_02_04/cf_j_sk_02_05",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_03_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_03_00/cf_j_sk_03_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_03_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_03_00/cf_j_sk_03_00/cf_j_sk_03_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_03_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_03_00/cf_j_sk_03_00/cf_j_sk_03_01/cf_j_sk_03_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_03_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_03_00/cf_j_sk_03_00/cf_j_sk_03_01/cf_j_sk_03_02/cf_j_sk_03_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_03_04",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_03_00/cf_j_sk_03_00/cf_j_sk_03_01/cf_j_sk_03_02/cf_j_sk_03_03/cf_j_sk_03_04",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_03_05",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_03_00/cf_j_sk_03_00/cf_j_sk_03_01/cf_j_sk_03_02/cf_j_sk_03_03/cf_j_sk_03_04/cf_j_sk_03_05",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_04_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_04_00/cf_j_sk_04_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_04_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_04_00/cf_j_sk_04_00/cf_j_sk_04_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_04_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_04_00/cf_j_sk_04_00/cf_j_sk_04_01/cf_j_sk_04_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_04_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_04_00/cf_j_sk_04_00/cf_j_sk_04_01/cf_j_sk_04_02/cf_j_sk_04_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_04_04",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_04_00/cf_j_sk_04_00/cf_j_sk_04_01/cf_j_sk_04_02/cf_j_sk_04_03/cf_j_sk_04_04",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_04_05",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_04_00/cf_j_sk_04_00/cf_j_sk_04_01/cf_j_sk_04_02/cf_j_sk_04_03/cf_j_sk_04_04/cf_j_sk_04_05",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_05_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_05_00/cf_j_sk_05_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_05_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_05_00/cf_j_sk_05_00/cf_j_sk_05_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_05_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_05_00/cf_j_sk_05_00/cf_j_sk_05_01/cf_j_sk_05_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_05_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_05_00/cf_j_sk_05_00/cf_j_sk_05_01/cf_j_sk_05_02/cf_j_sk_05_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_05_04",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_05_00/cf_j_sk_05_00/cf_j_sk_05_01/cf_j_sk_05_02/cf_j_sk_05_03/cf_j_sk_05_04",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_05_05",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_05_00/cf_j_sk_05_00/cf_j_sk_05_01/cf_j_sk_05_02/cf_j_sk_05_03/cf_j_sk_05_04/cf_j_sk_05_05",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_06_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_06_00/cf_j_sk_06_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_06_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_06_00/cf_j_sk_06_00/cf_j_sk_06_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_06_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_06_00/cf_j_sk_06_00/cf_j_sk_06_01/cf_j_sk_06_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_06_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_06_00/cf_j_sk_06_00/cf_j_sk_06_01/cf_j_sk_06_02/cf_j_sk_06_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_06_04",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_06_00/cf_j_sk_06_00/cf_j_sk_06_01/cf_j_sk_06_02/cf_j_sk_06_03/cf_j_sk_06_04",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_06_05",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_06_00/cf_j_sk_06_00/cf_j_sk_06_01/cf_j_sk_06_02/cf_j_sk_06_03/cf_j_sk_06_04/cf_j_sk_06_05",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_07_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_07_00/cf_j_sk_07_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_07_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_07_00/cf_j_sk_07_00/cf_j_sk_07_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_07_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_07_00/cf_j_sk_07_00/cf_j_sk_07_01/cf_j_sk_07_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_07_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_07_00/cf_j_sk_07_00/cf_j_sk_07_01/cf_j_sk_07_02/cf_j_sk_07_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_07_04",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_07_00/cf_j_sk_07_00/cf_j_sk_07_01/cf_j_sk_07_02/cf_j_sk_07_03/cf_j_sk_07_04",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_sk_07_05",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_d_sk_top/cf_d_sk_07_00/cf_j_sk_07_00/cf_j_sk_07_01/cf_j_sk_07_02/cf_j_sk_07_03/cf_j_sk_07_04/cf_j_sk_07_05",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_spinesk_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_spinesk_00/cf_j_spinesk_00",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_spinesk_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_spinesk_00/cf_j_spinesk_00/cf_j_spinesk_01",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_spinesk_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_spinesk_00/cf_j_spinesk_00/cf_j_spinesk_01/cf_j_spinesk_02",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_spinesk_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_spinesk_00/cf_j_spinesk_00/cf_j_spinesk_01/cf_j_spinesk_02/cf_j_spinesk_03",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_spinesk_04",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_spinesk_00/cf_j_spinesk_00/cf_j_spinesk_01/cf_j_spinesk_02/cf_j_spinesk_03/cf_j_spinesk_04",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_spinesk_05",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_spinesk_00/cf_j_spinesk_00/cf_j_spinesk_01/cf_j_spinesk_02/cf_j_spinesk_03/cf_j_spinesk_04/cf_j_spinesk_05",
+      "reason": "drop"
+    },
+    {
+      "leaf": "cf_j_thumb04_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/cf_j_thumb01_L/cf_j_thumb02_L/cf_j_thumb03_L/cf_j_thumb04_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_j_thumb04_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/cf_j_thumb01_R/cf_j_thumb02_R/cf_j_thumb03_R/cf_j_thumb04_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_n_pee",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cf_j_kokan/cf_n_pee",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_bnip015_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_s_bnip015_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_bnip015_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_s_bnip015_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_bnip025_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_j_bnip02root_L/cf_s_bnip025_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_bnip025_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_j_bnip02root_R/cf_s_bnip025_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_bnip02_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_j_bnip02root_L/cf_s_bnip02_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_bnip02_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_j_bnip02root_R/cf_s_bnip02_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_bnipacc_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_j_bnip02root_L/cf_s_bnip02_L/cf_j_bnip02_L/cf_s_bnipacc_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_bnipacc_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_j_bnip02root_R/cf_s_bnip02_R/cf_j_bnip02_R/cf_s_bnipacc_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_elboback_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_s_forearm01_L/cf_s_elboback_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_elboback_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_s_forearm01_R/cf_s_elboback_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_kneeB_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_s_leg01_L/cf_s_kneeB_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_kneeB_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_s_leg01_R/cf_s_kneeB_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_leg_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_s_waist02/cf_s_leg_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_leg_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_s_waist02/cf_s_leg_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_wrist_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_d_wrist_L/cf_s_wrist_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cf_s_wrist_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_d_wrist_R/cf_s_wrist_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cm_J_dan100_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cm_J_dan101_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00/cm_J_dan101_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cm_J_dan109_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00/cm_J_dan101_00/cm_J_dan109_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cm_J_dan_f_L",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/cm_J_dan_f_L",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cm_J_dan_f_R",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/cm_J_dan_f_R",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cm_J_dan_f_top",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "cm_J_dan_top",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ana_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_ana/cf_j_ana/cf_s_ana/k_f_ana_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ana_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_ana/cf_j_ana/cf_s_ana/k_f_ana_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ana_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_ana/cf_j_ana/cf_s_ana/k_f_ana_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ana_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_ana/cf_j_ana/cf_s_ana/k_f_ana_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ancleL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg03_L/cf_s_leg03_L/k_f_ancleL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ancleL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg03_L/cf_s_leg03_L/k_f_ancleL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ancleL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg03_L/cf_s_leg03_L/k_f_ancleL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ancleL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_leg03_L/cf_s_leg03_L/k_f_ancleL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ancleR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg03_R/cf_s_leg03_R/k_f_ancleR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ancleR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg03_R/cf_s_leg03_R/k_f_ancleR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ancleR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg03_R/cf_s_leg03_R/k_f_ancleR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_ancleR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_leg03_R/cf_s_leg03_R/k_f_ancleR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armlowL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_s_forearm01_L/k_f_armlowL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armlowL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_s_forearm01_L/k_f_armlowL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armlowL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_s_forearm01_L/k_f_armlowL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armlowL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_s_forearm01_L/k_f_armlowL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armlowR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_s_forearm01_R/k_f_armlowR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armlowR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_s_forearm01_R/k_f_armlowR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armlowR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_s_forearm01_R/k_f_armlowR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armlowR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_s_forearm01_R/k_f_armlowR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armupL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm02_L/cf_s_arm02_L/k_f_armupL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armupL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm02_L/cf_s_arm02_L/k_f_armupL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armupL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm02_L/cf_s_arm02_L/k_f_armupL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armupL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_d_arm02_L/cf_s_arm02_L/k_f_armupL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armupR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm02_R/cf_s_arm02_R/k_f_armupR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armupR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm02_R/cf_s_arm02_R/k_f_armupR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armupR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm02_R/cf_s_arm02_R/k_f_armupR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_armupR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_d_arm02_R/cf_s_arm02_R/k_f_armupR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_dansaki00_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00/cm_J_dan101_00/cm_J_dan109_00/k_f_dansaki00_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_dansaki00_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00/cm_J_dan101_00/cm_J_dan109_00/k_f_dansaki00_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_dansaki00_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00/cm_J_dan101_00/cm_J_dan109_00/k_f_dansaki00_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_dansaki00_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00/cm_J_dan101_00/cm_J_dan109_00/k_f_dansaki00_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_dansao00_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00/cm_J_dan101_00/k_f_dansao00_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_dansao00_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00/cm_J_dan101_00/k_f_dansao00_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_dansao00_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00/cm_J_dan101_00/k_f_dansao00_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_dansao00_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan100_00/cm_J_dan101_00/k_f_dansao00_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_handL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/k_f_handL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_handL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/k_f_handL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_handL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/k_f_handL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_handL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_j_arm00_L/cf_j_forearm01_L/cf_j_hand_L/cf_s_hand_L/k_f_handL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_handR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/k_f_handR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_handR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/k_f_handR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_handR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/k_f_handR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_handR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R/cf_s_hand_R/k_f_handR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_head_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/k_f_head_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_head_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/k_f_head_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_head_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/k_f_head_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_head_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_j_head/cf_s_head/k_f_head_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kokan_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cf_j_kokan/k_f_kokan_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kokan_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cf_j_kokan/k_f_kokan_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kokan_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cf_j_kokan/k_f_kokan_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kokan_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cf_j_kokan/k_f_kokan_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kosi01_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_s_waist01/k_f_kosi01_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kosi01_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_s_waist01/k_f_kosi01_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kosi01_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_s_waist01/k_f_kosi01_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kosi01_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_s_waist01/k_f_kosi01_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kosi02_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_s_waist02/k_f_kosi02_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kosi02_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_s_waist02/k_f_kosi02_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kosi02_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_s_waist02/k_f_kosi02_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_kosi02_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_s_waist02/k_f_kosi02_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legkneeL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_kneeF_L/k_f_legkneeL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legkneeL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_kneeF_L/k_f_legkneeL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legkneeL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_kneeF_L/k_f_legkneeL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legkneeL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_d_kneeF_L/k_f_legkneeL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legkneeR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_kneeF_R/k_f_legkneeR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legkneeR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_kneeF_R/k_f_legkneeR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legkneeR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_kneeF_R/k_f_legkneeR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legkneeR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_d_kneeF_R/k_f_legkneeR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_leglowL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_s_leg01_L/k_f_leglowL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_leglowL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_s_leg01_L/k_f_leglowL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_leglowL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_s_leg01_L/k_f_leglowL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_leglowL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_s_leg01_L/k_f_leglowL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_leglowR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_s_leg01_R/k_f_leglowR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_leglowR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_s_leg01_R/k_f_leglowR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_leglowR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_s_leg01_R/k_f_leglowR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_leglowR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_s_leg01_R/k_f_leglowR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legupL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh01_L/cf_s_thigh01_L/k_f_legupL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legupL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh01_L/cf_s_thigh01_L/k_f_legupL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legupL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh01_L/cf_s_thigh01_L/k_f_legupL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legupL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_d_thigh01_L/cf_s_thigh01_L/k_f_legupL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legupR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh01_R/cf_s_thigh01_R/k_f_legupR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legupR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh01_R/cf_s_thigh01_R/k_f_legupR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legupR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh01_R/cf_s_thigh01_R/k_f_legupR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_legupR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_d_thigh01_R/cf_s_thigh01_R/k_f_legupR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune00L_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/k_f_mune00L_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune00L_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/k_f_mune00L_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune00L_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/k_f_mune00L_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune00L_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/k_f_mune00L_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune00R_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/k_f_mune00R_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune00R_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/k_f_mune00R_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune00R_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/k_f_mune00R_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune00R_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/k_f_mune00R_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune01L_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_s_bust01_L/k_f_mune01L_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune01L_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_s_bust01_L/k_f_mune01L_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune01L_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_s_bust01_L/k_f_mune01L_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune01L_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_s_bust01_L/k_f_mune01L_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune01R_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_s_bust01_R/k_f_mune01R_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune01R_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_s_bust01_R/k_f_mune01R_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune01R_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_s_bust01_R/k_f_mune01R_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune01R_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_s_bust01_R/k_f_mune01R_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune02L_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_s_bust02_L/k_f_mune02L_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune02L_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_s_bust02_L/k_f_mune02L_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune02L_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_s_bust02_L/k_f_mune02L_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune02L_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_s_bust02_L/k_f_mune02L_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune02R_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_s_bust02_R/k_f_mune02R_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune02R_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_s_bust02_R/k_f_mune02R_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune02R_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_s_bust02_R/k_f_mune02R_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune02R_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_s_bust02_R/k_f_mune02R_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune03L_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_s_bust03_L/k_f_mune03L_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune03L_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_s_bust03_L/k_f_mune03L_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune03L_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_s_bust03_L/k_f_mune03L_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune03L_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_s_bust03_L/k_f_mune03L_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune03R_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_s_bust03_R/k_f_mune03R_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune03R_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_s_bust03_R/k_f_mune03R_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune03R_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_s_bust03_R/k_f_mune03R_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_mune03R_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_s_bust03_R/k_f_mune03R_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_munenipL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_j_bnip02root_L/cf_s_bnip02_L/cf_j_bnip02_L/k_f_munenipL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_munenipL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_j_bnip02root_L/cf_s_bnip02_L/cf_j_bnip02_L/k_f_munenipL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_munenipL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_j_bnip02root_L/cf_s_bnip02_L/cf_j_bnip02_L/k_f_munenipL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_munenipL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_L/cf_d_bust01_L/cf_j_bust01_L/cf_d_bust02_L/cf_j_bust02_L/cf_d_bust03_L/cf_j_bust03_L/cf_d_bnip01_L/cf_j_bnip02root_L/cf_s_bnip02_L/cf_j_bnip02_L/k_f_munenipL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_munenipR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_j_bnip02root_R/cf_s_bnip02_R/cf_j_bnip02_R/k_f_munenipR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_munenipR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_j_bnip02root_R/cf_s_bnip02_R/cf_j_bnip02_R/k_f_munenipR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_munenipR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_j_bnip02root_R/cf_s_bnip02_R/cf_j_bnip02_R/k_f_munenipR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_munenipR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_bust00/cf_s_bust00_R/cf_d_bust01_R/cf_j_bust01_R/cf_d_bust02_R/cf_j_bust02_R/cf_d_bust03_R/cf_j_bust03_R/cf_d_bnip01_R/cf_j_bnip02root_R/cf_s_bnip02_R/cf_j_bnip02_R/k_f_munenipR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_neck_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_s_neck/k_f_neck_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_neck_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_s_neck/k_f_neck_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_neck_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_s_neck/k_f_neck_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_neck_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_j_neck/cf_s_neck/k_f_neck_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_shoulderL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_d_shoulder02_L/cf_s_shoulder02_L/k_f_shoulderL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_shoulderL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_d_shoulder02_L/cf_s_shoulder02_L/k_f_shoulderL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_shoulderL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_d_shoulder02_L/cf_s_shoulder02_L/k_f_shoulderL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_shoulderL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_L/cf_j_shoulder_L/cf_d_shoulder02_L/cf_s_shoulder02_L/k_f_shoulderL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_shoulderR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_d_shoulder02_R/cf_s_shoulder02_R/k_f_shoulderR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_shoulderR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_d_shoulder02_R/cf_s_shoulder02_R/k_f_shoulderR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_shoulderR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_d_shoulder02_R/cf_s_shoulder02_R/k_f_shoulderR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_shoulderR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_d_shoulder02_R/cf_s_shoulder02_R/k_f_shoulderR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_siriL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L/cf_d_siri01_L/cf_j_siri_L/cf_s_siri_L/k_f_siriL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_siriL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L/cf_d_siri01_L/cf_j_siri_L/cf_s_siri_L/k_f_siriL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_siriL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L/cf_d_siri01_L/cf_j_siri_L/cf_s_siri_L/k_f_siriL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_siriL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_L/cf_d_siri01_L/cf_j_siri_L/cf_s_siri_L/k_f_siriL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_siriR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R/cf_d_siri01_R/cf_j_siri_R/cf_s_siri_R/k_f_siriR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_siriR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R/cf_d_siri01_R/cf_j_siri_R/cf_s_siri_R/k_f_siriR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_siriR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R/cf_d_siri01_R/cf_j_siri_R/cf_s_siri_R/k_f_siriR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_siriR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_siri_R/cf_d_siri01_R/cf_j_siri_R/cf_s_siri_R/k_f_siriR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine01_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_s_spine01/k_f_spine01_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine01_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_s_spine01/k_f_spine01_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine01_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_s_spine01/k_f_spine01_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine01_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_s_spine01/k_f_spine01_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine02_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_s_spine02/k_f_spine02_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine02_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_s_spine02/k_f_spine02_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine02_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_s_spine02/k_f_spine02_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine02_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_s_spine02/k_f_spine02_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine03_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03/k_f_spine03_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine03_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03/k_f_spine03_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine03_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03/k_f_spine03_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_spine03_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_s_spine03/k_f_spine03_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaC_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/k_f_tamaC_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaC_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/k_f_tamaC_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaC_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/k_f_tamaC_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaC_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/k_f_tamaC_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/cm_J_dan_f_L/k_f_tamaL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/cm_J_dan_f_L/k_f_tamaL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/cm_J_dan_f_L/k_f_tamaL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/cm_J_dan_f_L/k_f_tamaL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/cm_J_dan_f_R/k_f_tamaR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/cm_J_dan_f_R/k_f_tamaR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/cm_J_dan_f_R/k_f_tamaR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_tamaR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_d_kokan/cm_J_dan_top/cm_J_dan_f_top/cm_J_dan_f_R/k_f_tamaR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_toeL_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L/cf_j_foot_L/cf_j_toes_L/k_f_toeL_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_toeL_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L/cf_j_foot_L/cf_j_toes_L/k_f_toeL_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_toeL_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L/cf_j_foot_L/cf_j_toes_L/k_f_toeL_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_toeL_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_L/cf_j_leg01_L/cf_j_leg03_L/cf_j_foot_L/cf_j_toes_L/k_f_toeL_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_toeR_00",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R/cf_j_foot_R/cf_j_toes_R/k_f_toeR_00",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_toeR_01",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R/cf_j_foot_R/cf_j_toes_R/k_f_toeR_01",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_toeR_02",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R/cf_j_foot_R/cf_j_toes_R/k_f_toeR_02",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "k_f_toeR_03",
+      "path": "cf_j_root/cf_n_height/cf_j_hips/cf_j_waist01/cf_j_waist02/cf_j_thigh00_R/cf_j_leg01_R/cf_j_leg03_R/cf_j_foot_R/cf_j_toes_R/k_f_toeR_03",
+      "reason": "no hc leaf"
+    },
+    {
+      "leaf": "n_body",
+      "path": "cf_o_root/n_body",
+      "reason": "drop"
+    },
+    {
+      "leaf": "n_body_silhouette",
+      "path": "cf_o_root/n_silhouetteTop/n_body_silhouette",
+      "reason": "drop"
+    },
+    {
+      "leaf": "n_cf_hit",
+      "path": "cf_o_root/n_cf_hit",
+      "reason": "drop"
+    },
+    {
+      "leaf": "n_cm_body",
+      "path": "cf_o_root/n_cm_body",
+      "reason": "drop"
+    },
+    {
+      "leaf": "n_dankon",
+      "path": "cf_o_root/n_body/n_dankon",
+      "reason": "drop"
+    },
+    {
+      "leaf": "n_dankon 1",
+      "path": "cf_o_root/n_cm_body/n_dankon 1",
+      "reason": "drop"
+    },
+    {
+      "leaf": "n_mnpb",
+      "path": "cf_o_root/n_body/o_body_a/n_mnpb",
+      "reason": "drop"
+    },
+    {
+      "leaf": "n_mnpb 1",
+      "path": "cf_o_root/n_cm_body/o_body_a 1/n_mnpb 1",
+      "reason": "drop"
+    },
+    {
+      "leaf": "n_silhouetteTop",
+      "path": "cf_o_root/n_silhouetteTop",
+      "reason": "drop"
+    },
+    {
+      "leaf": "n_tang",
+      "path": "cf_o_root/n_tang",
+      "reason": "drop"
+    },
+    {
+      "leaf": "n_tang_silhouette",
+      "path": "cf_o_root/n_silhouetteTop/n_tang_silhouette",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_body_a",
+      "path": "cf_o_root/n_body/o_body_a",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_body_a 1",
+      "path": "cf_o_root/n_cm_body/o_body_a 1",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_dan_f",
+      "path": "cf_o_root/n_cm_body/n_dankon 1/o_dan_f",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_dankon",
+      "path": "cf_o_root/n_body/n_dankon/o_dankon",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_dankon 1",
+      "path": "cf_o_root/n_cm_body/n_dankon 1/o_dankon 1",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_gomu",
+      "path": "cf_o_root/n_body/n_dankon/o_dankon/o_gomu",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_gomu 1",
+      "path": "cf_o_root/n_cm_body/n_dankon 1/o_dankon 1/o_gomu 1",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_armL",
+      "path": "cf_o_root/n_cf_hit/o_hit_armL",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_armR",
+      "path": "cf_o_root/n_cf_hit/o_hit_armR",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_footL",
+      "path": "cf_o_root/n_cf_hit/o_hit_footL",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_footR",
+      "path": "cf_o_root/n_cf_hit/o_hit_footR",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_handL",
+      "path": "cf_o_root/n_cf_hit/o_hit_handL",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_handR",
+      "path": "cf_o_root/n_cf_hit/o_hit_handR",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_hara",
+      "path": "cf_o_root/n_cf_hit/o_hit_hara",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_haraB",
+      "path": "cf_o_root/n_cf_hit/o_hit_haraB",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_haraUnder",
+      "path": "cf_o_root/n_cf_hit/o_hit_haraUnder",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_kneeBL",
+      "path": "cf_o_root/n_cf_hit/o_hit_kneeBL",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_kneeBR",
+      "path": "cf_o_root/n_cf_hit/o_hit_kneeBR",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_kneeL",
+      "path": "cf_o_root/n_cf_hit/o_hit_kneeL",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_kneeR",
+      "path": "cf_o_root/n_cf_hit/o_hit_kneeR",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_kokan",
+      "path": "cf_o_root/n_cf_hit/o_hit_kokan",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_legBL",
+      "path": "cf_o_root/n_cf_hit/o_hit_legBL",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_legBR",
+      "path": "cf_o_root/n_cf_hit/o_hit_legBR",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_legL",
+      "path": "cf_o_root/n_cf_hit/o_hit_legL",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_legR",
+      "path": "cf_o_root/n_cf_hit/o_hit_legR",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_mune",
+      "path": "cf_o_root/n_cf_hit/o_hit_mune",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_muneB",
+      "path": "cf_o_root/n_cf_hit/o_hit_muneB",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_siriL",
+      "path": "cf_o_root/n_cf_hit/o_hit_siriL",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_hit_siriR",
+      "path": "cf_o_root/n_cf_hit/o_hit_siriR",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_mnpa",
+      "path": "cf_o_root/n_body/o_body_a/n_mnpb/o_mnpa",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_mnpa 1",
+      "path": "cf_o_root/n_cm_body/o_body_a 1/n_mnpb 1/o_mnpa 1",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_mnpb",
+      "path": "cf_o_root/n_body/o_body_a/n_mnpb/o_mnpb",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_shadowcaster",
+      "path": "cf_o_root/n_body/o_body_a/o_shadowcaster",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_shadowcaster_cm",
+      "path": "cf_o_root/n_cm_body/o_body_a 1/o_shadowcaster_cm",
+      "reason": "drop"
+    },
+    {
+      "leaf": "o_tang",
+      "path": "cf_o_root/n_tang/o_tang",
+      "reason": "drop"
+    }
+  ],
+  "comment_unmapped": [
+    "cf_d_backsk_00 extra/phys, first pose drop",
+    "cf_d_sk_00_00 extra/phys, first pose drop",
+    "cf_d_sk_01_00 extra/phys, first pose drop",
+    "cf_d_sk_02_00 extra/phys, first pose drop",
+    "cf_d_sk_03_00 extra/phys, first pose drop",
+    "cf_d_sk_04_00 extra/phys, first pose drop",
+    "cf_d_sk_05_00 extra/phys, first pose drop",
+    "cf_d_sk_06_00 extra/phys, first pose drop",
+    "cf_d_sk_07_00 extra/phys, first pose drop",
+    "cf_d_sk_top extra/phys, first pose drop",
+    "cf_hit_arm_L extra/phys, first pose drop",
+    "cf_hit_arm_R extra/phys, first pose drop",
+    "cf_hit_berry extra/phys, first pose drop",
+    "cf_hit_bust02_L extra/phys, first pose drop",
+    "cf_hit_bust02_R extra/phys, first pose drop",
+    "cf_hit_bust03_L extra/phys, first pose drop",
+    "cf_hit_bust03_R extra/phys, first pose drop",
+    "cf_hit_leg01_L extra/phys, first pose drop",
+    "cf_hit_leg01_R extra/phys, first pose drop",
+    "cf_hit_leg02_L extra/phys, first pose drop",
+    "cf_hit_leg02_R extra/phys, first pose drop",
+    "cf_hit_neck extra/phys, first pose drop",
+    "cf_hit_shoulder_L extra/phys, first pose drop",
+    "cf_hit_shoulder_R extra/phys, first pose drop",
+    "cf_hit_siri_L extra/phys, first pose drop",
+    "cf_hit_siri_R extra/phys, first pose drop",
+    "cf_hit_spine01 extra/phys, first pose drop",
+    "cf_hit_spine02_L extra/phys, first pose drop",
+    "cf_hit_spine03 extra/phys, first pose drop",
+    "cf_hit_thigh01_L extra/phys, first pose drop",
+    "cf_hit_thigh01_R extra/phys, first pose drop",
+    "cf_hit_thigh02_L extra/phys, first pose drop",
+    "cf_hit_thigh02_R extra/phys, first pose drop",
+    "cf_hit_thigh03_L extra/phys, first pose drop",
+    "cf_hit_thigh03_R extra/phys, first pose drop",
+    "cf_hit_waist02 extra/phys, first pose drop",
+    "cf_hit_waist_L extra/phys, first pose drop",
+    "cf_hit_wrist_L extra/phys, first pose drop",
+    "cf_hit_wrist_R extra/phys, first pose drop",
+    "cf_j_backsk_C_01 extra/phys, first pose drop",
+    "cf_j_backsk_C_02 extra/phys, first pose drop",
+    "cf_j_backsk_C_03 extra/phys, first pose drop",
+    "cf_j_backsk_L_01 extra/phys, first pose drop",
+    "cf_j_backsk_L_02 extra/phys, first pose drop",
+    "cf_j_backsk_L_03 extra/phys, first pose drop",
+    "cf_j_backsk_R_01 extra/phys, first pose drop",
+    "cf_j_backsk_R_02 extra/phys, first pose drop",
+    "cf_j_backsk_R_03 extra/phys, first pose drop",
+    "cf_j_sk_00_00 extra/phys, first pose drop",
+    "cf_j_sk_00_01 extra/phys, first pose drop",
+    "cf_j_sk_00_02 extra/phys, first pose drop",
+    "cf_j_sk_00_03 extra/phys, first pose drop",
+    "cf_j_sk_00_04 extra/phys, first pose drop",
+    "cf_j_sk_00_05 extra/phys, first pose drop",
+    "cf_j_sk_01_00 extra/phys, first pose drop",
+    "cf_j_sk_01_01 extra/phys, first pose drop",
+    "cf_j_sk_01_02 extra/phys, first pose drop",
+    "cf_j_sk_01_03 extra/phys, first pose drop",
+    "cf_j_sk_01_04 extra/phys, first pose drop",
+    "cf_j_sk_01_05 extra/phys, first pose drop",
+    "cf_j_sk_02_00 extra/phys, first pose drop",
+    "cf_j_sk_02_01 extra/phys, first pose drop",
+    "cf_j_sk_02_02 extra/phys, first pose drop",
+    "cf_j_sk_02_03 extra/phys, first pose drop",
+    "cf_j_sk_02_04 extra/phys, first pose drop",
+    "cf_j_sk_02_05 extra/phys, first pose drop",
+    "cf_j_sk_03_00 extra/phys, first pose drop",
+    "cf_j_sk_03_01 extra/phys, first pose drop",
+    "cf_j_sk_03_02 extra/phys, first pose drop",
+    "cf_j_sk_03_03 extra/phys, first pose drop",
+    "cf_j_sk_03_04 extra/phys, first pose drop",
+    "cf_j_sk_03_05 extra/phys, first pose drop",
+    "cf_j_sk_04_00 extra/phys, first pose drop",
+    "cf_j_sk_04_01 extra/phys, first pose drop",
+    "cf_j_sk_04_02 extra/phys, first pose drop",
+    "cf_j_sk_04_03 extra/phys, first pose drop",
+    "cf_j_sk_04_04 extra/phys, first pose drop",
+    "cf_j_sk_04_05 extra/phys, first pose drop",
+    "cf_j_sk_05_00 extra/phys, first pose drop",
+    "cf_j_sk_05_01 extra/phys, first pose drop",
+    "cf_j_sk_05_02 extra/phys, first pose drop",
+    "cf_j_sk_05_03 extra/phys, first pose drop",
+    "cf_j_sk_05_04 extra/phys, first pose drop",
+    "cf_j_sk_05_05 extra/phys, first pose drop",
+    "cf_j_sk_06_00 extra/phys, first pose drop",
+    "cf_j_sk_06_01 extra/phys, first pose drop",
+    "cf_j_sk_06_02 extra/phys, first pose drop",
+    "cf_j_sk_06_03 extra/phys, first pose drop",
+    "cf_j_sk_06_04 extra/phys, first pose drop",
+    "cf_j_sk_06_05 extra/phys, first pose drop",
+    "cf_j_sk_07_00 extra/phys, first pose drop",
+    "cf_j_sk_07_01 extra/phys, first pose drop",
+    "cf_j_sk_07_02 extra/phys, first pose drop",
+    "cf_j_sk_07_03 extra/phys, first pose drop",
+    "cf_j_sk_07_04 extra/phys, first pose drop",
+    "cf_j_sk_07_05 extra/phys, first pose drop",
+    "cf_j_spinesk_00 extra/phys, first pose drop",
+    "cf_j_spinesk_01 extra/phys, first pose drop",
+    "cf_j_spinesk_02 extra/phys, first pose drop",
+    "cf_j_spinesk_03 extra/phys, first pose drop",
+    "cf_j_spinesk_04 extra/phys, first pose drop",
+    "cf_j_spinesk_05 extra/phys, first pose drop",
+    "n_body extra/phys, first pose drop",
+    "n_body_silhouette extra/phys, first pose drop",
+    "n_cf_hit extra/phys, first pose drop",
+    "n_cm_body extra/phys, first pose drop",
+    "n_dankon extra/phys, first pose drop",
+    "n_dankon 1 extra/phys, first pose drop",
+    "n_mnpb extra/phys, first pose drop",
+    "n_mnpb 1 extra/phys, first pose drop",
+    "n_silhouetteTop extra/phys, first pose drop",
+    "n_tang extra/phys, first pose drop",
+    "n_tang_silhouette extra/phys, first pose drop",
+    "o_body_a extra/phys, first pose drop",
+    "o_body_a 1 extra/phys, first pose drop",
+    "o_dan_f extra/phys, first pose drop",
+    "o_dankon extra/phys, first pose drop",
+    "o_dankon 1 extra/phys, first pose drop",
+    "o_gomu extra/phys, first pose drop",
+    "o_gomu 1 extra/phys, first pose drop",
+    "o_hit_armL extra/phys, first pose drop",
+    "o_hit_armR extra/phys, first pose drop",
+    "o_hit_footL extra/phys, first pose drop",
+    "o_hit_footR extra/phys, first pose drop",
+    "o_hit_handL extra/phys, first pose drop",
+    "o_hit_handR extra/phys, first pose drop",
+    "o_hit_hara extra/phys, first pose drop",
+    "o_hit_haraB extra/phys, first pose drop",
+    "o_hit_haraUnder extra/phys, first pose drop",
+    "o_hit_kneeBL extra/phys, first pose drop",
+    "o_hit_kneeBR extra/phys, first pose drop",
+    "o_hit_kneeL extra/phys, first pose drop",
+    "o_hit_kneeR extra/phys, first pose drop",
+    "o_hit_kokan extra/phys, first pose drop",
+    "o_hit_legBL extra/phys, first pose drop",
+    "o_hit_legBR extra/phys, first pose drop",
+    "o_hit_legL extra/phys, first pose drop",
+    "o_hit_legR extra/phys, first pose drop",
+    "o_hit_mune extra/phys, first pose drop",
+    "o_hit_muneB extra/phys, first pose drop",
+    "o_hit_siriL extra/phys, first pose drop",
+    "o_hit_siriR extra/phys, first pose drop",
+    "o_mnpa extra/phys, first pose drop",
+    "o_mnpa 1 extra/phys, first pose drop",
+    "o_mnpb extra/phys, first pose drop",
+    "o_shadowcaster extra/phys, first pose drop",
+    "o_shadowcaster_cm extra/phys, first pose drop",
+    "o_tang extra/phys, first pose drop"
+  ],
+  "hc_only_leaves": [
+    "_GOMI",
+    "_N",
+    "cf_d_arm00_L",
+    "cf_d_arm00_R",
+    "cf_d_elbo_L",
+    "cf_d_elbo_R",
+    "cf_d_elboback_L",
+    "cf_d_elboback_R",
+    "cf_d_forearm00_L",
+    "cf_d_forearm00_R",
+    "cf_d_forearm01_L",
+    "cf_d_forearm01_R",
+    "cf_d_forearm03_L",
+    "cf_d_forearm03_R",
+    "cf_d_forearm_wrist_L",
+    "cf_d_forearm_wrist_R",
+    "cf_d_hipleg1_L",
+    "cf_d_hipleg1_R",
+    "cf_d_hipleg2_L",
+    "cf_d_hipleg2_R",
+    "cf_d_kneeB_L",
+    "cf_d_kneeB_R",
+    "cf_d_leg00_L",
+    "cf_d_leg00_R",
+    "cf_d_leg01_L",
+    "cf_d_leg01_R",
+    "cf_d_siri_C",
+    "cf_d_thigh00_L",
+    "cf_d_thigh00_R",
+    "cf_j_bnip02_root_L",
+    "cf_j_bnip02_root_R",
+    "cf_j_dan100_00",
+    "cf_j_dan101_00",
+    "cf_j_dan109_00",
+    "cf_j_dan_f_L",
+    "cf_j_dan_f_R",
+    "cf_j_dan_f_top",
+    "cf_j_dan_top",
+    "cf_j_shoulder02_L",
+    "cf_j_shoulder02_R",
+    "cf_n_root",
+    "cf_n_siri01_L",
+    "cf_n_siri01_R",
+    "cf_s_bnip01_bustsize_L",
+    "cf_s_bnip01_bustsize_R",
+    "cf_s_bnip02_root_L",
+    "cf_s_bnip02_root_R",
+    "cf_s_bnip02_root_bustsize_L",
+    "cf_s_bnip02_root_bustsize_R",
+    "cf_s_bnip02_root_nipblow_L",
+    "cf_s_bnip02_root_nipblow_R",
+    "cf_s_bnip02_tip_L",
+    "cf_s_bnip02_tip_R",
+    "cf_s_bnip02_tip_bustsize_L",
+    "cf_s_bnip02_tip_bustsize_R",
+    "cf_s_bnip02_tip_nipblow_L",
+    "cf_s_bnip02_tip_nipblow_R",
+    "cf_s_bnip02_tip_nipsize_L",
+    "cf_s_bnip02_tip_nipsize_R",
+    "cf_s_bust00_C",
+    "cf_s_forearm03_L",
+    "cf_s_forearm03_R",
+    "cf_s_hand_sub_L",
+    "cf_s_hand_sub_R",
+    "cf_s_headlink",
+    "cf_s_hipleg1_L",
+    "cf_s_hipleg1_R",
+    "cf_s_hipleg2_L",
+    "cf_s_hipleg2_R",
+    "cf_s_hiplegroot",
+    "cf_s_index01_L",
+    "cf_s_index01_R",
+    "cf_s_index02_L",
+    "cf_s_index02_R",
+    "cf_s_index03_L",
+    "cf_s_index03_R",
+    "cf_s_knee_L",
+    "cf_s_knee_R",
+    "cf_s_kokan",
+    "cf_s_little01_L",
+    "cf_s_little01_R",
+    "cf_s_little02_L",
+    "cf_s_little02_R",
+    "cf_s_little03_L",
+    "cf_s_little03_R",
+    "cf_s_middle01_L",
+    "cf_s_middle01_R",
+    "cf_s_middle02_L",
+    "cf_s_middle02_R",
+    "cf_s_middle03_L",
+    "cf_s_middle03_R",
+    "cf_s_ring01_L",
+    "cf_s_ring01_R",
+    "cf_s_ring02_L",
+    "cf_s_ring02_R",
+    "cf_s_ring03_L",
+    "cf_s_ring03_R",
+    "cf_s_shoulder01_L",
+    "cf_s_shoulder01_R",
+    "cf_s_siri_C",
+    "cf_s_thumb01_L",
+    "cf_s_thumb01_R",
+    "cf_s_thumb02_L",
+    "cf_s_thumb02_R",
+    "cf_s_thumb03_L",
+    "cf_s_thumb03_R",
+    "cf_t_bnip02_L",
+    "cf_t_bnip02_R",
+    "cf_t_bnip02_root_L",
+    "cf_t_bnip02_root_R",
+    "cf_t_bust01_L",
+    "cf_t_bust01_R",
+    "cf_t_bust02_L",
+    "cf_t_bust02_R",
+    "cf_t_bust03_L",
+    "cf_t_bust03_R",
+    "cf_t_elbo_L",
+    "cf_t_elbo_R",
+    "cf_t_hand_L",
+    "cf_t_hand_R",
+    "cf_t_hips",
+    "cf_t_knee_L",
+    "cf_t_knee_R",
+    "cf_t_leg_L",
+    "cf_t_leg_R",
+    "cf_t_root",
+    "cf_t_shoulder_L",
+    "cf_t_shoulder_R",
+    "cf_t_waist_L",
+    "cf_t_waist_R",
+    "mnpa",
+    "mnpb",
+    "o_body",
+    "o_body_shadow",
+    "o_nail_foot"
+  ],
+  "hash_map": {
+    "0": 0,
+    "723323190": 723323190,
+    "492943715": 4271623083,
+    "3705944706": 1392466989,
+    "522651450": 4242372082,
+    "3735192795": 1354359412,
+    "518352141": 4246675397,
+    "3747671788": 1367050307,
+    "606673802": 606673802,
+    "1655882038": 3006727114,
+    "2554432029": 1099542872,
+    "2832652209": 1648581787,
+    "3747586854": 4123042657,
+    "3529340288": 1612478811,
+    "2782134551": 3430477533,
+    "3550420919": 1641943916,
+    "2752932640": 3451553002,
+    "3602820341": 3602820341,
+    "749834646": 749834646,
+    "3130091147": 1958902728,
+    "2252051421": 4151916512,
+    "3101153490": 1988412817,
+    "2222796164": 4114581945,
+    "3105207013": 2001121190,
+    "2243905459": 4110279566,
+    "296702233": 296702233,
+    "467529131": 3842642018,
+    "2367934743": 2989245677,
+    "1418477923": 681005979,
+    "2153945513": 1524910801,
+    "2443603755": 4006416406,
+    "2077052236": 78000753,
+    "420864859": 1275347955,
+    "2181457971": 3608660123,
+    "3861902985": 2855719216,
+    "3097521731": 4105783802,
+    "2034558990": 2034558990,
+    "1529156440": 1529156440,
+    "1091032565": 3023237428,
+    "1140841689": 3332520888,
+    "577372292": 2375395079,
+    "2474537456": 1320136523,
+    "2457634250": 2457634250,
+    "3777289355": 3777289355,
+    "353279895": 3530805110,
+    "3759145356": 414437740,
+    "3810347843": 2830156555,
+    "1058142961": 2073030928,
+    "3071572506": 394600790,
+    "286993460": 915372699,
+    "737926982": 3832973626,
+    "1462519506": 1462519506,
+    "660061": 660061,
+    "459129893": 459129893,
+    "1825878194": 1825878194,
+    "266480249": 3626534343,
+    "2872901559": 198098463,
+    "3250812660": 436269894,
+    "639269307": 4138542592,
+    "3920682778": 1316457555,
+    "1046974986": 4156564991,
+    "4215663778": 747586332,
+    "1604008300": 4285102276,
+    "2892033993": 2007198331,
+    "1270472838": 2601434941,
+    "3799739937": 1169964392,
+    "900473649": 4228617412,
+    "2760404166": 2760404166,
+    "3294089424": 1856996779,
+    "788701690": 4001114151,
+    "2521103574": 1994754618,
+    "3031879432": 764876169,
+    "500462768": 3875044831,
+    "1154350928": 3904953794,
+    "1684196300": 1684196300,
+    "1024347768": 2503760766,
+    "2440303344": 1865639453,
+    "3739110461": 1238213565,
+    "1251998508": 3716945068,
+    "3624802542": 3624802542,
+    "4054629847": 4054629847,
+    "4232806941": 4232806941,
+    "890264964": 890264964,
+    "3097867311": 3097867311,
+    "3546561777": 3546561777,
+    "837657261": 837657261,
+    "1871682533": 1871682533,
+    "1733644146": 1733644146,
+    "2673255297": 2673255297,
+    "1397127454": 1397127454,
+    "3616763870": 3616763870,
+    "797999917": 797999917,
+    "3816839602": 3816839602,
+    "2474719366": 2474719366,
+    "1770915301": 1770915301,
+    "2302978306": 1312422371,
+    "2086287129": 2230970361,
+    "4213611451": 2961904627,
+    "657074697": 1672749544,
+    "3805300718": 1111563426,
+    "1155469760": 1665877871,
+    "295951513": 295951513,
+    "2767701": 2767701,
+    "1532799942": 1532799942,
+    "3037973396": 3037973396,
+    "4271693172": 4271693172,
+    "883907199": 883907199,
+    "3051322281": 3051322281,
+    "4124445818": 3455778138,
+    "4198782599": 2085904005,
+    "3730310865": 3866425329,
+    "3519700012": 1473926190,
+    "1911750007": 1239288919,
+    "2120263562": 4168134536,
+    "335990797": 45459092,
+    "2270708201": 427765450,
+    "4025111112": 4025111112,
+    "367357739": 367357739,
+    "2079488625": 3460335900,
+    "664121184": 2452053005,
+    "1733932111": 2539094868,
+    "3837905819": 349174912,
+    "1853908652": 1805460306,
+    "4068986708": 4154100394,
+    "1125363122": 3340508739,
+    "4060601542": 3008832063,
+    "2843795437": 2058977242,
+    "1400083654": 875814026,
+    "757224663": 3612773449,
+    "3660338241": 2581344025,
+    "3247345991": 3099297093,
+    "1379626704": 4007530009,
+    "2325646207": 2325646207,
+    "414901345": 3530884164,
+    "1865650422": 1675339675,
+    "790459264": 4193980143,
+    "2205803526": 1213574448,
+    "2159511590": 1448211785,
+    "752033696": 3892270742,
+    "826799702": 826799702,
+    "1250710871": 2061011777,
+    "539950834": 229643453,
+    "1211277370": 4267019687,
+    "3039897702": 55969275,
+    "1757812807": 1757812807,
+    "2335131297": 2335131297,
+    "1188900940": 1188900940,
+    "475864161": 457576931,
+    "2682671177": 2596958926,
+    "4103962458": 4085674712,
+    "1998992242": 1913262581,
+    "437101452": 488025614,
+    "2578902948": 2627390755,
+    "746155524": 746155524,
+    "2557411687": 2557411687
+  }
+}

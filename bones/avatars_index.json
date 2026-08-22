@@ -1,0 +1,20 @@
+{
+  "kk": {
+    "cf_body_lowAvatar": 311,
+    "tang2Avatar": 13,
+    "cf_body_00Avatar": 579
+  },
+  "hc": {
+    "cf_jm_body_00Avatar": 284,
+    "cm_jm_body_00Avatar": 284,
+    "cf_jm_body_bone_00Avatar": 300,
+    "cf_jm_head_00Avatar": 110,
+    "tang2Avatar": 13
+  },
+  "used": {
+    "kk_female": true,
+    "kk_male": true,
+    "hc_female": true,
+    "hc_male": true
+  }
+}

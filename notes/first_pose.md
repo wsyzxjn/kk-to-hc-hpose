@@ -1,0 +1,3 @@
+# First ported pose
+
+KK `khs_f_00`/`khs_m_00` (missionary, no item) onto HC template `sou_f_00`/`sou_m_00` as new ID 90 (`sou_*_90`), installed at `abdata/animator/h/{female,male}/090_01/sonyu.unity3d`. The lesson that shaped the whole pipeline: copying the entire KK muscle clip distorts the body (KK helper bones like `cf_s_elboback` sit 0.8m out, `cf_s_leg` scales to 2.6), so official clip structure is preserved and only `cf_j_*` rotations are overwritten — hips translation and RootT stay on the official pairing, RootQ follows the hips, and helper bones are frozen at frame one to stop idle jitter from the two systems fighting. Bone maps are `bones/map_f.json`/`map_m.json` (155 leaf bones aligned, ~106 actually used per clip).

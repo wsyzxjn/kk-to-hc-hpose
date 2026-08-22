@@ -1,0 +1,31 @@
+{
+  "comment": "KK khs_00 clip (without S_/M_/L_ prefix) → HC sou_00 states. Empty HC required states are filled by reuse.",
+  "map": {
+    "Idle": ["Idle"],
+    "Insert": ["Insert"],
+    "InsertIdle": ["D_Idle"],
+    "WLoop1": ["WLoop1"],
+    "WLoop2": ["WLoop2", "D_WLoop"],
+    "SLoop1": ["SLoop1"],
+    "SLoop2": ["SLoop2", "D_SLoop"],
+    "OLoop": ["OLoop", "D_OLoop"],
+    "Pull": ["Pull", "D_Pull"],
+    "Drop": ["Drop", "D_Drop"],
+    "IN_A": ["Orgasm_IN_A", "D_Orgasm_IN_A"],
+    "OUT_A": ["OrgasmM_OUT_A", "D_OrgasmM_OUT_A"],
+    "M_IN_Start": ["OrgasmM_IN", "D_OrgasmM_IN"],
+    "M_IN_Loop": ["OLoop"],
+    "M_OUT_Start": ["OrgasmM_OUT", "D_OrgasmM_OUT"],
+    "M_OUT_Loop": ["OLoop"],
+    "WS_IN_Start": ["OrgasmS_IN"],
+    "WS_IN_Loop": ["OLoop"],
+    "WS_IN_A": ["Orgasm_IN_A"],
+    "SS_IN_Start": ["OrgasmS_IN", "D_OrgasmS_IN"],
+    "SS_IN_Loop": ["OLoop"],
+    "SS_IN_A": ["Orgasm_IN_A"],
+    "WF_IN_Start": ["OrgasmF_IN"],
+    "WF_IN_Loop": ["OLoop"],
+    "SF_IN_Start": ["OrgasmF_IN", "D_OrgasmF_IN"],
+    "SF_IN_Loop": ["OLoop"]
+  }
+}

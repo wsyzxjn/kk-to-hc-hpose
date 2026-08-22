@@ -1,0 +1,9 @@
+{
+  "comment": "female M_Idle first key, local transform after remap",
+  "kk_hips_pos": [0.0, 0.0709, -0.205],
+  "kk_hips_rot": [-0.8238, 0.0, 0.0, 0.5669],
+  "hc_template_hips_pos": [0.0, 0.0747, -0.1641],
+  "hc_template_hips_rot": [-0.83, 0.0, 0.0, 0.5578],
+  "kk_spine01_rot": [0.1314, 0.0, 0.0, 0.9913],
+  "kk_thigh00_L_rot": [-0.7571, 0.1297, -0.1915, 0.611]
+}
